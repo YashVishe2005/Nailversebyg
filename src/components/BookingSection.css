@@ -1,0 +1,333 @@
+.nv-booking {
+  background: var(--bg-blush);
+}
+
+.nv-booking-shell {
+  background: var(--bg-white);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 36px;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.nv-mode-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.nv-mode-toggle-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.nv-form-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fdebec;
+  border: 1px solid #eab7be;
+  color: #8b2034;
+  font-size: 0.82rem;
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.nv-booking-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.nv-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 14px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-soft);
+  background: var(--bg-cream);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: all 0.2s ease;
+}
+
+.nv-mode-btn.is-active {
+  background: var(--accent-berry);
+  border-color: var(--accent-berry);
+  color: #fff;
+}
+
+.nv-booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.nv-form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.nv-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nv-field span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.nv-field input,
+.nv-field select,
+.nv-field textarea {
+  padding: 10px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-cream);
+  font-size: 0.85rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.nv-field textarea {
+  border-radius: 14px;
+  resize: vertical;
+}
+
+.nv-field input:focus,
+.nv-field select:focus,
+.nv-field textarea:focus {
+  border-color: var(--accent-berry);
+  background: var(--bg-white);
+}
+
+.nv-slots-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nv-slot-pill {
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-cream);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: all 0.2s ease;
+}
+
+.nv-slot-pill.is-active {
+  background: var(--accent-berry);
+  border-color: var(--accent-berry);
+  color: #fff;
+}
+
+.nv-booking-submit {
+  width: 100%;
+  margin-top: 6px;
+  padding: 14px;
+  border-radius: var(--radius-pill);
+}
+
+/* Confirmation card */
+.nv-booking-success {
+  text-align: center;
+  padding: 28px 18px;
+}
+
+.nv-success-icon {
+  color: var(--accent-berry);
+  margin-bottom: 10px;
+}
+
+.nv-booking-ref {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-berry-soft);
+  color: var(--accent-berry-dark);
+  font-size: 0.76rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.nv-booking-success h3 {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  margin-bottom: 10px;
+}
+
+.nv-booking-success p {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  max-width: 460px;
+  margin: 0 auto 22px;
+}
+
+.nv-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Aside */
+.nv-booking-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.nv-aside-oval {
+  width: 260px;
+  height: 290px;
+  border-radius: 50% 50% 45% 45% / 48% 48% 52% 52%;
+  overflow: hidden;
+  border: 6px solid var(--bg-blush);
+  box-shadow: var(--shadow-card);
+}
+
+.nv-aside-oval img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nv-aside-info h4 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.nv-aside-info p {
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+}
+
+.nv-aside-note {
+  margin-top: 8px;
+  color: var(--accent-berry-dark) !important;
+  font-weight: 500;
+}
+
+/* Dark Hours Banner */
+.nv-hours-banner {
+  position: relative;
+  background: var(--bg-dark);
+  color: #ffffff;
+  padding: 78px 0;
+  overflow: hidden;
+}
+
+.nv-hours-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(25, 19, 21, 0.25) 0%, rgba(25, 19, 21, 0.92) 55%),
+    url('/images/ivory-gold-french.jpg') left center/cover no-repeat;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.nv-hours-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+}
+
+.nv-hours-card {
+  max-width: 480px;
+}
+
+.nv-hours-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f3c4cf;
+  margin-bottom: 8px;
+}
+
+.nv-hours-card h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.6vw, 2.75rem);
+  margin-bottom: 24px;
+}
+
+.nv-hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.nv-hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.nv-hours-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 24px;
+  background: #fff;
+  color: var(--ink-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: all 0.25s ease;
+}
+
+.nv-hours-btn:hover {
+  background: var(--accent-berry-soft);
+  color: var(--accent-berry-dark);
+}
+
+@media (max-width: 960px) {
+  .nv-booking-shell {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+  .nv-hours-grid {
+    grid-template-columns: 1fr;
+  }
+  .nv-hours-spacer {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .nv-form-row-2,
+  .nv-mode-toggle {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,130 @@
+.nv-footer {
+  background: var(--bg-blush);
+  border-top: 1px solid var(--border-soft);
+  padding-top: 64px;
+}
+
+.nv-footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1.15fr 1fr;
+  gap: 36px;
+  padding-bottom: 48px;
+}
+
+.nv-footer-brand p {
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+  margin: 14px 0 18px;
+  max-width: 310px;
+}
+
+.nv-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.nv-socials a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--bg-white);
+  border: 1px solid var(--border-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-primary);
+  transition: all 0.2s ease;
+}
+
+.nv-socials a:hover {
+  background: var(--accent-berry);
+  border-color: var(--accent-berry);
+  color: #fff;
+}
+
+.nv-footer-col h4 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  margin-bottom: 14px;
+}
+
+.nv-footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.nv-footer-col a {
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+  transition: color 0.2s ease;
+}
+
+.nv-footer-col a:hover {
+  color: var(--accent-berry);
+}
+
+.nv-contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.83rem;
+  color: var(--ink-secondary);
+}
+
+.nv-contact-list svg {
+  color: var(--accent-berry);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.nv-hours-footer li {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+}
+
+.nv-hours-footer strong {
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.nv-footer-bottom {
+  background: var(--bg-white);
+  border-top: 1px solid var(--border-soft);
+  padding: 16px 0;
+}
+
+.nv-footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.nv-top-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--accent-berry);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 960px) {
+  .nv-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .nv-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

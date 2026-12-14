@@ -1,0 +1,8 @@
+{
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "dev": "deno run -A node_modules/vite/bin/vite.js",
+    "build": "deno run -A node_modules/vite/bin/vite.js build",
+    "preview": "deno run -A node_modules/vite/bin/vite.js preview"
+  }
+}

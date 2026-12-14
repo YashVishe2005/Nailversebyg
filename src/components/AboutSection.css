@@ -1,0 +1,157 @@
+.nv-about {
+  background: var(--bg-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.nv-leaf-bg {
+  position: absolute;
+  color: rgba(157, 67, 89, 0.11);
+  pointer-events: none;
+}
+
+.nv-leaf-top {
+  width: 210px;
+  top: 24px;
+  left: -30px;
+}
+
+.nv-about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.nv-about-content .section-heading {
+  margin-bottom: 20px;
+}
+
+.nv-about-text {
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 16px;
+}
+
+.nv-about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 26px 0 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.nv-stat-item strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.95rem;
+  line-height: 1.1;
+  color: var(--ink-primary);
+}
+
+.nv-stat-item span {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.nv-city-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.nv-chips-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-berry);
+  margin-right: 4px;
+}
+
+.nv-city-chip {
+  font-size: 0.75rem;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-cream);
+  border: 1px solid var(--border-soft);
+  color: var(--ink-secondary);
+}
+
+.nv-about-collage {
+  position: relative;
+  min-height: 450px;
+}
+
+.nv-collage-back {
+  width: 68%;
+  height: 310px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  margin-left: auto;
+}
+
+.nv-collage-back img,
+.nv-collage-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--transition-smooth);
+}
+
+.nv-about-collage:hover .nv-collage-back img {
+  transform: scale(1.04);
+}
+
+.nv-collage-front {
+  position: absolute;
+  left: 0;
+  bottom: 36px;
+  width: 60%;
+  height: 270px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 7px solid var(--bg-white);
+  box-shadow: var(--shadow-hover);
+}
+
+.nv-about-script {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  transform: rotate(-7deg);
+}
+
+@media (max-width: 960px) {
+  .nv-about-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .nv-about-collage {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 540px) {
+  .nv-about-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+  .nv-about-collage {
+    min-height: 370px;
+  }
+  .nv-collage-back {
+    height: 240px;
+  }
+  .nv-collage-front {
+    height: 210px;
+    bottom: 30px;
+  }
+}

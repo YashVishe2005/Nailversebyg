@@ -1,0 +1,39 @@
+:root {
+  /* Core Palette — Inspired by Editorial Blush & Rosewood Nail Studio Aesthetic */
+  --bg-blush: #f1ece9;
+  --bg-cream: #fcf7f4;
+  --bg-white: #ffffff;
+  --bg-dark: #191315;
+  --bg-mocha: #3d3133;
+
+  --accent-berry: #9d4359;
+  --accent-berry-dark: #7d3144;
+  --accent-berry-soft: #f5e5e9;
+  --accent-gold: #c69a53;
+
+  --ink-primary: #141012;
+  --ink-secondary: #5c4f52;
+  --ink-muted: #8b7b7f;
+  --border-soft: #e6d8d4;
+  --border-berry: rgba(157, 67, 89, 0.35);
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: 'Sacramento', cursive;
+
+  /* Radii & Elevation */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 12px 32px rgba(25, 19, 21, 0.06);
+  --shadow-card: 0 18px 40px rgba(84, 42, 52, 0.08);
+  --shadow-hover: 0 24px 48px rgba(84, 42, 52, 0.14);
+
+  /* Layout */
+  --container-max: 1200px;
+  --nav-height: 78px;
+  --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}

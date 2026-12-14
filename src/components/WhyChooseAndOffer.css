@@ -1,0 +1,196 @@
+.nv-why {
+  background: var(--bg-blush);
+}
+
+.nv-why-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 54px;
+  align-items: center;
+}
+
+.nv-why-copy .section-heading {
+  margin-bottom: 14px;
+}
+
+.nv-why-intro {
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 28px;
+}
+
+.nv-reasons-list {
+  display: grid;
+  gap: 18px;
+}
+
+.nv-reason-item {
+  padding-left: 16px;
+  border-left: 2px solid var(--accent-berry);
+}
+
+.nv-reason-item h4 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--ink-primary);
+  margin-bottom: 4px;
+}
+
+.nv-reason-item p {
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+.nv-why-photos {
+  position: relative;
+  min-height: 450px;
+}
+
+.nv-why-photo-top {
+  width: 72%;
+  height: 310px;
+  margin-left: auto;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.nv-why-photo-bottom {
+  position: absolute;
+  left: 0;
+  bottom: 14px;
+  width: 56%;
+  height: 225px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 6px solid var(--bg-blush);
+  box-shadow: var(--shadow-hover);
+}
+
+.nv-why-photo-top img,
+.nv-why-photo-bottom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Wavy Promo Band */
+.nv-offer-band {
+  position: relative;
+  background: linear-gradient(125deg, #2b1e22 0%, #4d333b 55%, #23181c 100%);
+  color: #ffffff;
+  padding: 120px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.nv-offer-band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('/images/velvet-wine-cutout.jpg') center/cover no-repeat;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.nv-wave {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  z-index: 2;
+}
+
+.nv-wave-top {
+  top: -1px;
+}
+
+.nv-wave-bottom {
+  bottom: -1px;
+}
+
+.nv-offer-inner {
+  position: relative;
+  z-index: 3;
+  max-width: 680px;
+}
+
+.nv-offer-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f6cad4;
+  margin-bottom: 10px;
+}
+
+.nv-offer-inner h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.15rem, 4.6vw, 3.4rem);
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.nv-offer-inner p {
+  font-size: 0.96rem;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 26px;
+}
+
+.nv-offer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.nv-offer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  color: var(--accent-berry-dark);
+  padding: 13px 26px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.nv-offer-btn:hover {
+  background: var(--accent-berry-soft);
+  transform: translateY(-2px);
+}
+
+.nv-offer-link {
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 960px) {
+  .nv-why-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .nv-why-photos {
+    max-width: 480px;
+    width: 100%;
+    margin: 0 auto;
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 540px) {
+  .nv-offer-band {
+    padding: 96px 0;
+  }
+  .nv-wave {
+    height: 44px;
+  }
+}
